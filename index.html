@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scroll Progress Bar — CodeWithUzma</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Progress UI -->
+  <div class="progress-wrap" role="region" aria-label="Page scroll progress">
+    <div class="progress-bar" id="progressBar" role="progressbar" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Scroll progress">
+      <div class="progress-fill" id="progressFill"></div>
+      <div class="progress-knob" id="progressKnob" aria-hidden="true"></div>
+    </div>
+    <div class="progress-meta">
+      <span class="badge" id="progressText">0%</span>
+      <span>Click or drag on the bar to jump through the page.</span>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">▲ Top</button>
+
+  <!-- Demo Content -->
+  <header>
+    <h1>Scroll Progress Bar</h1>
+    <p class="lead">A sleek, accessible scroll progress component with click-to-seek and a smart “Back to Top” button. Built in vanilla JavaScript, perfect for your portfolio and interviews.</p>
+  </header>
+
+  <main class="container">
+    <div class="card"><h2>Section 1</h2><p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque recusandae quae, laboriosam accusantium consequuntur nam at quia dignissimos repellat cum ipsam id quisquam, nihil voluptatum vero architecto deleniti ducimus! Maxime.</p></div>
+    <div class="card"><h2>Section 2</h2><p>Quae, voluptatum iusto expedita incidunt pariatur velit animi laborum molestiae minus dolor, amet porro, ipsum molestias perferendis sapiente cumque odit sint reiciendis? Blanditiis adipisci possimus vero alias error minus exercitationem.</p></div>
+    <div class="spacer"></div>
+    <div class="card"><h2>Section 3</h2><p>Architecto amet, iure! Odio perferendis maxime harum dicta impedit neque, provident quaerat natus dolorum placeat aliquam porro minima eos aliquid? Aspernatur ex impedit quasi necessitatibus mollitia repudiandae id reiciendis a.</p></div>
+    <div class="spacer"></div>
+    <div class="card"><h2>Section 4</h2><p>Dolores ipsum pariatur asperiores voluptas, vero explicabo, illum minus quasi consequuntur sit eveniet id ea tempora possimus fugit nihil ex adipisci. Quod dolore inventore sint ipsam quasi dolor nostrum saepe.</p></div>
+    <div class="card"><h2>Section 5</h2><p>Voluptatum dolorem tempora minus quam deleniti optio exercitationem asperiores accusamus soluta assumenda iusto nam, deserunt est possimus consequatur labore sint architecto! Natus itaque quae necessitatibus omnis beatae optio tenetur a!</p></div>
+    <div class="spacer"></div>
+    <div class="card"><h2>Section 6</h2><p>Optio exercitationem nam, molestias, velit quisquam dolore voluptate consequuntur! Veritatis id aperiam delectus ratione, in nihil? Dicta eius, neque, veritatis error, quibusdam id sequi, consequuntur odio laborum aliquam sit repellendus.</p></div>
+    <div class="spacer"></div>
+    <div class="card"><h2>Section 7</h2><p>Fugit possimus consequuntur rem soluta nobis consectetur temporibus nesciunt magni dolores at amet cumque eligendi repellat, nulla, molestias mollitia eius blanditiis! Natus laboriosam autem nostrum quos quasi itaque omnis adipisci.</p></div>
+    <div class="spacer"></div>
+    <div class="card"><h2>Finish 🎉</h2><p>You made it! The bar should now read 100%.</p></div>
+    <div style="height: 30vh"></div>
+
+     <footer class="foot">Made with 💖 by <b>CodeWithUzma</b></footer>
+  </main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
